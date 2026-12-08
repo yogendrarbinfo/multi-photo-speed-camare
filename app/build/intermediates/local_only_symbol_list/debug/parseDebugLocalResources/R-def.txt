@@ -49,7 +49,10 @@ drawable ripple_fore_2
 drawable ripple_rounded
 drawable ripple_rounded_15
 drawable round_circle
-drawable style
+drawable section_back
+drawable section_back_2
+drawable section_background
+drawable section_bottom
 id appBarLayout
 id bottomBar
 id bottomControlBar
@@ -90,6 +93,7 @@ id ivPreview
 id ivThumbnail
 id llRes
 id main
+id motionSettingsLayout
 id progressBar
 id recyclerView
 id rel_main
@@ -99,9 +103,14 @@ id seekBarInterval
 id selectionOverlay
 id settingsPanel
 id speedSlider
+id spinnerMotionBurstCount
 id spinnerRepeatCount
+id spinnerSensitivity
+id switchAutoRearm
+id switchContinuousDetection
 id switchGridLines
 id switchLocationTags
+id switchMotionTrigger
 id switchShutterSound
 id toolbar
 id topControlBar

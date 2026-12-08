@@ -24,7 +24,7 @@
 
 
     <!-- Base application theme. -->
-    <style name="MyToolBarTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+    <style name="MyToolBarTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
         <item name="android:windowBackground">@color/bg_color</item>

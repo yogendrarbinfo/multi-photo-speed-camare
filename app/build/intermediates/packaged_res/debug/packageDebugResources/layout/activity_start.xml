@@ -28,33 +28,34 @@
         android:padding="32dp"
         android:layout_centerInParent="true">
 
-        <com.google.android.material.button.MaterialButton
+        <Button
             android:id="@+id/btnTimerCamera"
             android:layout_width="match_parent"
             android:layout_height="64dp"
             android:layout_marginBottom="16dp"
+            android:background="@drawable/section_back"
             android:text="Timer Camera"
-            android:textSize="18sp"
-            app:cornerRadius="12dp" />
+            android:textColor="@color/white"
+            android:textSize="18sp" />
 
-       <com.google.android.material.button.MaterialButton
+       <Button
                 android:id="@+id/btnBurstToVideo"
                 android:layout_width="match_parent"
                 android:layout_height="64dp"
                 android:layout_marginBottom="16dp"
+           android:background="@drawable/section_back"
                 android:text="Burst to Video Camera"
-                android:textSize="18sp"
-                app:cornerRadius="12dp" />
+           android:textColor="@color/white"
+                android:textSize="18sp" />
 
-        <com.google.android.material.button.MaterialButton
+        <Button
             android:id="@+id/btnSavedPhotos"
             android:layout_width="match_parent"
             android:layout_height="64dp"
+            android:background="@drawable/section_back"
             android:text="Saved Photos"
             android:textSize="18sp"
-            app:cornerRadius="12dp"
-            app:strokeColor="?attr/colorPrimary"
-            app:strokeWidth="2dp" />
+            android:textColor="@color/white" />
 
     </LinearLayout>
 

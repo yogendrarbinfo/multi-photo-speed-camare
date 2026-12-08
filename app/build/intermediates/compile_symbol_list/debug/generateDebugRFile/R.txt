@@ -47,7 +47,10 @@ int drawable ripple_fore_2 0x0
 int drawable ripple_rounded 0x0
 int drawable ripple_rounded_15 0x0
 int drawable round_circle 0x0
-int drawable style 0x0
+int drawable section_back 0x0
+int drawable section_back_2 0x0
+int drawable section_background 0x0
+int drawable section_bottom 0x0
 int id appBarLayout 0x0
 int id bottomBar 0x0
 int id bottomControlBar 0x0
@@ -88,6 +91,7 @@ int id ivPreview 0x0
 int id ivThumbnail 0x0
 int id llRes 0x0
 int id main 0x0
+int id motionSettingsLayout 0x0
 int id progressBar 0x0
 int id recyclerView 0x0
 int id rel_main 0x0
@@ -97,9 +101,14 @@ int id seekBarInterval 0x0
 int id selectionOverlay 0x0
 int id settingsPanel 0x0
 int id speedSlider 0x0
+int id spinnerMotionBurstCount 0x0
 int id spinnerRepeatCount 0x0
+int id spinnerSensitivity 0x0
+int id switchAutoRearm 0x0
+int id switchContinuousDetection 0x0
 int id switchGridLines 0x0
 int id switchLocationTags 0x0
+int id switchMotionTrigger 0x0
 int id switchShutterSound 0x0
 int id toolbar 0x0
 int id topControlBar 0x0
