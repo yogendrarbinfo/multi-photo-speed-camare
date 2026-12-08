@@ -87,6 +87,15 @@ class BurstCameraActivity : AppCompatActivity() {
     private var timerMode = 0 // 0: Off, 1: 3s, 2: 5s, 3: 10s
     private var aspectRatio = 1 // 0: 4:3, 1: 16:9, 2: 1:1, 3: Full
     private var isFaceDetectionEnabled = false
+    
+    // Motion Trigger Variables
+    private var isMotionTriggerEnabled = false
+    private var motionSensitivity = 1 // 0: Low, 1: Med, 2: High
+    private var motionBurstCount = 20
+    private var continuousMotionDetection = false
+    private var autoRearmMotion = false
+    private var isMotionDetectionArmed = true
+    private var isCapturingMotionBurst = false
 
     private val requestCameraPermissionLauncher = registerForActivityResult(
         ActivityResultContracts.RequestPermission()
@@ -116,13 +125,21 @@ class BurstCameraActivity : AppCompatActivity() {
 
         initViews()
         setupSpinners()
-        restoreSettings()
         setupClickListeners()
 
         if (allPermissionsGranted()) {
             startCamera()
         } else {
             requestCameraPermissionLauncher.launch(Manifest.permission.CAMERA)
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        restoreSettings()
+        // If the user changed face detection or motion detection settings, we may need to restart the camera
+        if (allPermissionsGranted()) {
+            startCamera()
         }
     }
 
@@ -162,6 +179,16 @@ class BurstCameraActivity : AppCompatActivity() {
         timerMode = sharedPrefs.getInt("PREF_TIMER_MODE", 0)
         aspectRatio = sharedPrefs.getInt("PREF_ASPECT_RATIO", 1)
         isFaceDetectionEnabled = sharedPrefs.getBoolean("PREF_FACE_DETECTION", false)
+        
+        isMotionTriggerEnabled = sharedPrefs.getBoolean("PREF_MOTION_TRIGGER", false)
+        motionSensitivity = sharedPrefs.getInt("PREF_MOTION_SENSITIVITY", 1)
+        motionBurstCount = sharedPrefs.getInt("PREF_MOTION_BURST_COUNT", 20)
+        continuousMotionDetection = sharedPrefs.getBoolean("PREF_CONTINUOUS_DETECTION", false)
+        autoRearmMotion = sharedPrefs.getBoolean("PREF_AUTO_REARM", false)
+        
+        // Ensure armed initially
+        isMotionDetectionArmed = true
+        isCapturingMotionBurst = false
         
         val spinnerIndex = sharedPrefs.getInt("PREF_REPEAT_COUNT_INDEX", 0)
         spinnerRepeatCount.setSelection(spinnerIndex)
@@ -232,7 +259,7 @@ class BurstCameraActivity : AppCompatActivity() {
                 .setTargetAspectRatio(targetAspectRatio)
                 .setFlashMode(getFlashModeForCamera())
                 .build()
-                
+
             imageAnalysis = ImageAnalysis.Builder()
                 .setTargetAspectRatio(targetAspectRatio)
                 .setBackpressureStrategy(ImageAnalysis.STRATEGY_KEEP_ONLY_LATEST)
@@ -247,7 +274,7 @@ class BurstCameraActivity : AppCompatActivity() {
                 .addUseCase(preview)
                 .addUseCase(imageCapture!!)
 
-            if (isFaceDetectionEnabled && imageAnalysis != null) {
+            if (imageAnalysis != null && (isFaceDetectionEnabled || isMotionTriggerEnabled)) {
                 useCaseGroupBuilder.addUseCase(imageAnalysis!!)
             }
 
@@ -268,29 +295,82 @@ class BurstCameraActivity : AppCompatActivity() {
     }
 
     private inner class FaceAnalyzer : ImageAnalysis.Analyzer {
+        private var previousYData: ByteArray? = null
+        
         @SuppressLint("UnsafeOptInUsageError")
         override fun analyze(imageProxy: ImageProxy) {
             val mediaImage = imageProxy.image
-            if (mediaImage != null && isFaceDetectionEnabled) {
-                val image = InputImage.fromMediaImage(mediaImage, imageProxy.imageInfo.rotationDegrees)
-                
-                faceDetector.process(image)
-                    .addOnSuccessListener { faces ->
-                        val faceRects = faces.map { it.boundingBox }
-                        val isFront = cameraSelector == CameraSelector.DEFAULT_FRONT_CAMERA
+            if (mediaImage != null) {
+                // 1. Motion Detection Logic
+                if (isMotionTriggerEnabled && isMotionDetectionArmed && !isCapturingMotionBurst) {
+                    val yBuffer = imageProxy.planes[0].buffer
+                    val yData = ByteArray(yBuffer.remaining())
+                    yBuffer.get(yData)
+                    
+                    if (previousYData != null && previousYData!!.size == yData.size) {
+                        val step = 4 // sample every 4th pixel for speed
+                        var changedPixels = 0
+                        val totalPixels = yData.size / step
                         
-                        // Image coordinates are rotated, so width and height are swapped for 90/270 degrees
-                        val imgW = if (imageProxy.imageInfo.rotationDegrees % 180 == 90) imageProxy.height else imageProxy.width
-                        val imgH = if (imageProxy.imageInfo.rotationDegrees % 180 == 90) imageProxy.width else imageProxy.height
+                        val pixelDiffThreshold = when (motionSensitivity) {
+                            0 -> 60  // Low sensitivity
+                            1 -> 40  // Med
+                            else -> 25 // High
+                        }
                         
-                        faceOverlay.setFaces(faceRects, imgW, imgH, isFront)
+                        val areaThresholdRatio = when(motionSensitivity) {
+                            0 -> 0.08f // 8% area
+                            1 -> 0.04f // 4% area
+                            else -> 0.015f // 1.5% area
+                        }
+                        
+                        for (i in yData.indices step step) {
+                            val p1 = yData[i].toInt() and 0xFF
+                            val p2 = previousYData!![i].toInt() and 0xFF
+                            if (Math.abs(p1 - p2) > pixelDiffThreshold) {
+                                changedPixels++
+                            }
+                        }
+                        
+                        if (changedPixels.toFloat() / totalPixels > areaThresholdRatio) {
+                            // Motion detected!
+                            Log.d("BurstCameraActivity", "Motion detected! Triggering burst...")
+                            previousYData = null // Reset baseline
+                            runOnUiThread {
+                                triggerMotionBurst()
+                            }
+                        }
                     }
-                    .addOnFailureListener { e ->
-                        Log.e("BurstCameraActivity", "Face detection failed", e)
+                    
+                    // Only update baseline if we haven't triggered a burst
+                    if (!isCapturingMotionBurst) {
+                        previousYData = yData.clone() // Clone because buffer is reused
                     }
-                    .addOnCompleteListener {
-                        imageProxy.close()
-                    }
+                }
+
+                // 2. Face Detection Logic
+                if (isFaceDetectionEnabled) {
+                    val image = InputImage.fromMediaImage(mediaImage, imageProxy.imageInfo.rotationDegrees)
+                    
+                    faceDetector.process(image)
+                        .addOnSuccessListener { faces ->
+                            val faceRects = faces.map { it.boundingBox }
+                            val isFront = cameraSelector == CameraSelector.DEFAULT_FRONT_CAMERA
+                            
+                            val imgW = if (imageProxy.imageInfo.rotationDegrees % 180 == 90) imageProxy.height else imageProxy.width
+                            val imgH = if (imageProxy.imageInfo.rotationDegrees % 180 == 90) imageProxy.width else imageProxy.height
+                            
+                            faceOverlay.setFaces(faceRects, imgW, imgH, isFront)
+                        }
+                        .addOnFailureListener { e ->
+                            Log.e("BurstCameraActivity", "Face detection failed", e)
+                        }
+                        .addOnCompleteListener {
+                            imageProxy.close()
+                        }
+                } else {
+                    imageProxy.close()
+                }
             } else {
                 imageProxy.close()
             }
@@ -472,13 +552,22 @@ class BurstCameraActivity : AppCompatActivity() {
         }
     }
 
-    private fun startCaptureSequence() {
+    private fun triggerMotionBurst() {
+        if (!isMotionDetectionArmed || isCapturingMotionBurst) return
+        isCapturingMotionBurst = true
+        isMotionDetectionArmed = false
+        
+        Toast.makeText(this, "Motion Detected! Capturing $motionBurstCount photos...", Toast.LENGTH_SHORT).show()
+        startCaptureSequence(isMotionBurst = true)
+    }
+
+    private fun startCaptureSequence(isMotionBurst: Boolean = false) {
         lifecycleScope.launch {
             btnCapture.isEnabled = false
             btnCapture.alpha = 0.5f
 
-            // 1. Handle Timer
-            val timerSeconds = when (timerMode) {
+            // 1. Handle Timer (skip timer for motion burst)
+            val timerSeconds = if (isMotionBurst) 0 else when (timerMode) {
                 1 -> 3
                 2 -> 5
                 3 -> 10
@@ -495,18 +584,34 @@ class BurstCameraActivity : AppCompatActivity() {
             }
 
             // 2. Handle Burst/Repeat Captures
-            val countString = spinnerRepeatCount.selectedItem.toString()
-            val repeatCount = if (countString == "Custom") 1 else countString.toIntOrNull() ?: 1
+            val repeatCount = if (isMotionBurst) {
+                motionBurstCount
+            } else {
+                val countString = spinnerRepeatCount.selectedItem.toString()
+                if (countString == "Custom") 1 else countString.toIntOrNull() ?: 1
+            }
 
             for (i in 1..repeatCount) {
                 takePhoto()
                 if (i < repeatCount) {
-                    delay(selectedIntervalMillis)
+                    delay(selectedIntervalMillis) // Assuming we use the same selectedIntervalMillis or a fast one for motion
                 }
             }
 
             btnCapture.isEnabled = true
             btnCapture.alpha = 1.0f
+            
+            // 3. Post-capture motion rearming
+            if (isMotionBurst) {
+                isCapturingMotionBurst = false
+                if (autoRearmMotion || continuousMotionDetection) {
+                    delay(1000) // Cooldown before re-arming
+                    isMotionDetectionArmed = true
+                    Toast.makeText(this@BurstCameraActivity, "Motion detection re-armed", Toast.LENGTH_SHORT).show()
+                } else {
+                    Toast.makeText(this@BurstCameraActivity, "Motion detection paused. Toggle in settings to rearm.", Toast.LENGTH_LONG).show()
+                }
+            }
         }
     }
 
