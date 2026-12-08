@@ -1,0 +1,202 @@
+[
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_ripple_rounded_15.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\ripple_rounded_15.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\raw_notices.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\raw\\notices.xml"
+    },
+    {
+        "merged": "com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:/layout_activity_start.xml.flat",
+        "source": "com.example.dual.frontback.mulitphotospeedcamera.app-main-62:/layout/activity_start.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\anim_activity_slide_from_left.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\anim\\activity_slide_from_left.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\anim_view_push.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\anim\\view_push.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_bg_capture_button.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\bg_capture_button.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_burst_selection.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_burst_selection.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\anim_activity_slide_from_right.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\anim\\activity_slide_from_right.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_ripple_fore_2.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\ripple_fore_2.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\anim_dialog_zoom_in.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\anim\\dialog_zoom_in.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_saved_photos.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_saved_photos.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\anim_dialog_zoom_out.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\anim\\dialog_zoom_out.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_item_photo.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\item_photo.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_preview_adjust.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_preview_adjust.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_round_circle.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\round_circle.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_bg_popup_menu.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\bg_popup_menu.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_manage_trim.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_manage_trim.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_item_frame.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\item_frame.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\anim_activity_slide_to_right.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\anim\\activity_slide_to_right.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_ripple_rounded.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\ripple_rounded.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_ripple_circle.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\ripple_circle.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_camera_settings.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_camera_settings.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_ripple_fore.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\ripple_fore.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_start.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_start.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\anim_activity_slide_to_left.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\anim\\activity_slide_to_left.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\anim_fade_in.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_bg_focus_ring.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\bg_focus_ring.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_style.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\style.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_media_preview.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_media_preview.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_item_burst_photo.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\item_burst_photo.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_burst_camera.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_burst_camera.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\raw_rate_us_animation.json.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\raw\\rate_us_animation.json"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\drawable_ripple_fore_15.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\drawable\\ripple_fore_15.xml"
+    },
+    {
+        "merged": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-debug-60:\\layout_activity_export_share.xml.flat",
+        "source": "C:\\Program Files\\Java\\jdk-11.0.15\\daemon\\9.6.0\\com.example.dual.frontback.mulitphotospeedcamera.app-main-62:\\layout\\activity_export_share.xml"
+    }
+]

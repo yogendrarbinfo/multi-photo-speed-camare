@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#ffffff</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="text_white">#F9FAFA</color>
+    <color name="off_white">#EDEDED</color>
+
+
+    <color name="text_color">#EDEDED</color>
+
+    <color name="app_color">#2196f3</color>
+    <color name="tab_color">#2d304f</color>
+
+    <color name="icon_color">#F69518</color>
+
+    <color name="tool_bar_color">#05141D</color>
+    <color name="tool_bar_color_dark">#1f2b37</color>
+    <color name="tool_bar_color_light">#2f3e6a</color>
+    <color name="tool_bar_color_accent">#e89961</color>
+    <color name="tool_bar_color_item_press">#1f2b37</color>
+    <color name="tool_bar_title_text_color">#FFFFFF</color>
+    <color name="ripple_color">#CCCCCC</color>
+
+    <color name="black_overlay">#66000000</color>
+
+    <color name="splash_bg_color">#293644</color>
+
+    <color name="bg_color">#05141D</color>
+
+    <color name="menu_button_normal_color">#293644</color>
+    <color name="menu_button_press_color">#1f2b37</color>
+
+    <color name="label_color">#647A91</color>
+    <color name="color_border_color">#485869</color>
+
+    <color name="permission_title_text_color">#142e5a</color>
+    <color name="permission_desc_text_color">#647491</color>
+
+
+    <color name="material_red">#F44336</color>
+    <color name="material_blue">#2196f3</color>
+    <color name="material_green">#4caf50</color>
+</resources>

@@ -1,0 +1,12 @@
+lib/arm64-v8a/libimage_processing_util_jni.so->androidx.camera:camera-core:1.7.0
+lib/arm64-v8a/libsurface_util_jni.so->androidx.camera:camera-core:1.7.0
+lib/armeabi-v7a/libimage_processing_util_jni.so->androidx.camera:camera-core:1.7.0
+lib/armeabi-v7a/libsurface_util_jni.so->androidx.camera:camera-core:1.7.0
+lib/x86/libimage_processing_util_jni.so->androidx.camera:camera-core:1.7.0
+lib/x86/libsurface_util_jni.so->androidx.camera:camera-core:1.7.0
+lib/x86_64/libimage_processing_util_jni.so->androidx.camera:camera-core:1.7.0
+lib/x86_64/libsurface_util_jni.so->androidx.camera:camera-core:1.7.0
+lib/arm64-v8a/libface_detector_v2_jni.so->com.google.mlkit:face-detection:16.1.7
+lib/armeabi-v7a/libface_detector_v2_jni.so->com.google.mlkit:face-detection:16.1.7
+lib/x86/libface_detector_v2_jni.so->com.google.mlkit:face-detection:16.1.7
+lib/x86_64/libface_detector_v2_jni.so->com.google.mlkit:face-detection:16.1.7

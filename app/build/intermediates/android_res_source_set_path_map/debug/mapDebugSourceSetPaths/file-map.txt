@@ -1,0 +1,8 @@
+com.example.dual.frontback.mulitphotospeedcamera.app-pngs-0 C:\Users\RBINFOTECH\MulitPhotoSpeedCamera\app\build\generated\res\pngs\debug
+com.example.dual.frontback.mulitphotospeedcamera.app-updated_navigation_xml-1 C:\Users\RBINFOTECH\MulitPhotoSpeedCamera\app\build\generated\updated_navigation_xml\debug
+com.example.dual.frontback.mulitphotospeedcamera.app-packageDebugResources-2 C:\Users\RBINFOTECH\MulitPhotoSpeedCamera\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.dual.frontback.mulitphotospeedcamera.app-packageDebugResources-3 C:\Users\RBINFOTECH\MulitPhotoSpeedCamera\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.dual.frontback.mulitphotospeedcamera.app-debug-4 C:\Users\RBINFOTECH\MulitPhotoSpeedCamera\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.dual.frontback.mulitphotospeedcamera.app-debug-5 C:\Users\RBINFOTECH\MulitPhotoSpeedCamera\app\src\debug\res
+com.example.dual.frontback.mulitphotospeedcamera.app-main-6 C:\Users\RBINFOTECH\MulitPhotoSpeedCamera\app\src\main\res
+gradleHome-0 C:\Program Files\Java\jdk-11.0.15
